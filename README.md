@@ -54,3 +54,9 @@ Three results worth knowing, each covered by a test:
 [pqsniff](https://github.com/xydac/pqsniff) and [pqc-flow](https://github.com/CipherIQ/pqc-flow) inventory post-quantum use on live networks, QUIC included. Use those for monitoring. `hello-lens` is for diagnosing one capture: where the message was cut and what a one-segment parser would miss.
 
 Background and sources: [docs/RESEARCH.md](docs/RESEARCH.md). License: MIT.
+
+## Tests
+
+```bash
+python -m unittest discover -s tests
+```
